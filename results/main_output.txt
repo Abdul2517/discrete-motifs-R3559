@@ -1,0 +1,47 @@
+=== T1: preprocessing ===
+raw lines 25571, self-loops removed 642, duplicates removed 0 -> 24929 edges, 1005 nodes, 42 departments
+Top-20 departments by internal edges (index: dept [edges]):
+  0: 14 [1506], 1: 4 [1167], 2: 7 [679], 3: 21 [601], 4: 1 [502], 5: 10 [472], 6: 17 [441], 7: 0 [426], 8: 15 [357], 9: 11 [339], 10: 19 [306], 11: 13 [279], 12: 16 [236], 13: 36 [208], 14: 5 [147], 15: 9 [146], 16: 8 [134], 17: 22 [118], 18: 37 [99], 19: 20 [70]
+
+=== T1: parameters ===
+R                 = 3559
+pair number       = R mod 190 = 139 -> (i, j) = (9, 14)
+Department A      = top-20[9] = dept 11
+Department B      = top-20[14] = dept 5
+random networks   = 20 + (R mod 31) = 45
+swap attempts     = 6 x edges  (attempts-from = department)
+seed              = 3559
+
+=== Dept 11 (A): 29 nodes, 339 edges (T2); 2034 swap attempts x 45 networks ===
+Class   N(G)       mu   sigma       Z  result
+    1    125   141.04    9.17   -1.75  -
+    2     24    62.09    9.23   -4.12  anti-motif
+    3    403   388.96   17.81    0.79  -
+    4     11    19.71    5.61   -1.55  -
+    5     29    56.27   10.63   -2.57  anti-motif
+    6     95   123.73   10.32   -2.78  anti-motif
+    7     54    71.49    9.86   -1.77  -
+    8    194   138.58   19.10    2.90  MOTIF
+    9      2     6.87    3.17   -1.53  -
+   10     28    79.84   13.37   -3.88  anti-motif
+   11     27    31.53    6.33   -0.72  -
+   12    339   382.62   14.20   -3.07  anti-motif
+   13    387   328.69   10.93    5.33  MOTIF
+
+=== Dept 5 (B): 18 nodes, 147 edges (T2); 882 swap attempts x 45 networks ===
+Class   N(G)       mu   sigma       Z  result
+    1      8    16.44    3.23   -2.62  anti-motif
+    2     20    25.84    5.31   -1.10  -
+    3     61    54.42    6.67    0.99  -
+    4     12    17.20    3.70   -1.41  -
+    5     11    21.78    5.61   -1.92  -
+    6     22    23.82    4.50   -0.41  -
+    7     39    46.33    6.25   -1.17  -
+    8     62    44.07    9.37    1.91  -
+    9      0     3.44    2.33   -1.48  -
+   10     28    36.07    7.57   -1.07  -
+   11     29    20.16    3.58    2.47  MOTIF
+   12    105   118.24    9.25   -1.43  -
+   13     78    69.98    7.09    1.13  -
+
+Saved to results/
