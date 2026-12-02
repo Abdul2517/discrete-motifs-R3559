@@ -20,7 +20,11 @@ Section: A & B
 Responsible for:
 - **T3:** triad classification and tests (`triad_class.py`, `test_triad_class.py`)
 - **T7:** Z-score chart (`plot_chart.py`, `make_chart.py`)
-
+## Member 3 (25i-0124)
+Responsible for:
+- **T5:** degree-preserving randomization and tests (`randomize.py`, `test_randomize.py`)
+- **T6:** Z-scores (`zscores.py`)
+- **T8:** comparison of the two departments
 ## Sources and AI assistance
 - The T3 and T7 code is based on the reference code in the member 2 work package.
 - Claude was used to update the chart code for R = 3559, remove code comments,
@@ -37,4 +41,8 @@ T7 chart (needs matplotlib and `results/results_department.json`, which will be 
 ```
 pip install matplotlib
 python make_chart.py
+
+
+
 ```
+
